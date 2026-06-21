@@ -11,6 +11,8 @@ Reduce manual record keeping.
 Provide quick book searching.
 Maintain accurate book inventory.
 🛠 Features
+
+
 1. Add Book
 
 Allows users to add a new book to the library.
@@ -22,6 +24,8 @@ Author
 Category
 Price
 Quantity
+
+
 2. Update Book
 
 Allows modification of existing book information.
@@ -33,6 +37,8 @@ Author
 Category
 Price
 Quantity
+
+
 3. Delete Book
 
 Removes a book record from the library database.
@@ -48,6 +54,8 @@ Author
 Category
 Price
 Quantity
+
+
 5. Search Book
 
 Users can search for books by:
@@ -98,6 +106,7 @@ Library-Management-System/
 ├── package.json
 └── README.md
 🚀 Installation Steps
+
 1. Clone Repository
 git clone https://github.com/your-username/library-management-system.git
 2. Move into Project Folder
