@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results</title>
+
+    <link rel="stylesheet" href="/css/book.css">
+</head>
+<body>
+
+    <h1>Search Results</h1>
+
+    <a href="/getdata" class="home">
+        ← Back
+    </a>
+
+    <% if(books.length === 0){ %>
+
+        <h2 style="text-align:center;color:red;">
+            No Book Found
+        </h2>
+
+    <% } else { %>
+
+        <div class="container">
+
+            <% books.forEach((element)=>{ %>
+
+                <div class="card">
+
+                    <div class="book-image">
+
+                        <% if(element.bookImage){ %>
+
+                            <img
+                                src="/uploads/<%= element.bookImage %>"
+                                alt="Book Image">
+
+                        <% } %>
+
+                    </div>
+
+                    <div class="book-details">
+
+                        <div class="book-title">
+                            <%= element.Bookname %>
+                        </div>
+
+                        <p>
+                            <strong>Author:</strong>
+                            <%= element.Author %>
+                        </p>
+
+                        <p>
+                            <strong>Category:</strong>
+                            <%= element.Category %>
+                        </p>
+
+                        <div class="price">
+                            ₹ <%= element.Price %>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            <% }) %>
+
+        </div>
+
+    <% } %>
+
+</body>
+</html>

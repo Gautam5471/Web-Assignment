@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/update/<%= data._id %>"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <input type="text"
+           name="Bookname"
+           value="<%= data.Bookname %>">
+
+    <input type="text"
+           name="Author"
+           value="<%= data.Author %>">
+
+    <input type="text"
+           name="Category"
+           value="<%= data.Category %>">
+
+    <input type="number"
+           name="Price"
+           value="<%= data.Price %>">
+
+    <input type="number"
+           name="Quantity"
+           value="<%= data.Quantity %>">
+
+    <input type="file"
+           name="bookImage"
+           accept="image/*">
+
+    <button type="submit">
+        Update Book
+    </button>
+
+</form>
+</body>
+</html>

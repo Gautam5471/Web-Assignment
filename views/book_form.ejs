@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/form.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📚 Add New Book</h1>
+
+        <form action="/createdata"
+              method="POST"
+              enctype="multipart/form-data">
+
+            <input type="text"
+                   name="Bookname"
+                   placeholder="Enter Book Name"
+                   required>
+
+            <input type="text"
+                   name="Author"
+                   placeholder="Enter Author Name"
+                   required>
+
+            <input type="text"
+                   name="Category"
+                   placeholder="Enter Category"
+                   required>
+
+            <input type="number"
+                   name="Price"
+                   placeholder="Enter Price"
+                   required>
+
+            <input type="number"
+                   name="Quantity"
+                   placeholder="Enter Quantity"
+                   required>
+
+            <input type="file"
+                   name="bookImage"
+                   accept="image/*">
+
+            <button type="submit">
+                Add Book
+            </button>
+
+        </form>
+
+        <a href="/" class="back-btn">🏠 Back to Home</a>
+
+    </div>
+
+</body>
+</html>
